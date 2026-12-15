@@ -1,0 +1,52 @@
+
+/* 1. Universal reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Global design variables */
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+}
+
+/* 3. Body */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+/* 4. Form elements */
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* 5. Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 6. React root */
+#root {
+  min-height: 100vh;
+}
